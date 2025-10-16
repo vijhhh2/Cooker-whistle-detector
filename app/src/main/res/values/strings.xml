@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cooker Whistle Detector</string>
+    <string name="app_title">Meet Cooker Whistle Detector</string>
+    <string name="app_cooker_description">Cooker in idle state</string>
+    <string name="button_start">Start</string>
+    <string name="button_stop">Stop</string>
+</resources>
