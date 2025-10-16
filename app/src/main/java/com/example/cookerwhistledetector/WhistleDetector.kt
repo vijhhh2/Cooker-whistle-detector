@@ -7,8 +7,6 @@ import kotlin.math.sqrt
 class WhistleDetector(
     private val sampleRate: Int = 44100
 ) {
-    private val TAG = "WhistleDetector"
-
     // Whistle characteristics
     private val whistleFreqMin = 4000.0 // Hz - minimum whistle frequency
     private val whistleFreqMax = 10000.0 // Hz - maximum whistle frequency
@@ -229,25 +227,25 @@ class WhistleDetector(
     /**
      * Updates detection parameters dynamically
      */
-    fun updateParameters(
-        minFreq: Double? = null,
-        maxFreq: Double? = null,
-        sensitivity: Float? = null // 0.0 to 1.0
-    ) {
-        minFreq?.let {
-            whistleFreqMin.let { /* update if needed */ }
-        }
-        maxFreq?.let {
-            whistleFreqMax.let { /* update if needed */ }
-        }
-        sensitivity?.let {
-            // Adjust energy threshold based on sensitivity
-            // Lower sensitivity = higher threshold
-            energyThreshold.let { threshold ->
-                // energyThreshold = 100.0 * (1.0 - it)
-            }
-        }
-    }
+//    fun updateParameters(
+//        minFreq: Double? = null,
+//        maxFreq: Double? = null,
+//        sensitivity: Float? = null // 0.0 to 1.0
+//    ) {
+//        minFreq?.let {
+//            whistleFreqMin.let { /* update if needed */ }
+//        }
+//        maxFreq?.let {
+//            whistleFreqMax.let { /* update if needed */ }
+//        }
+//        sensitivity?.let {
+//            // Adjust energy threshold based on sensitivity
+//            // Lower sensitivity = higher threshold
+//            energyThreshold.let { threshold ->
+//                // energyThreshold = 100.0 * (1.0 - it)
+//            }
+//        }
+//    }
 
     /**
      * Get current detection state for debugging
