@@ -28,11 +28,14 @@
             </intent-filter>
         </activity>
         <service
-            android:name=".CookerWhistleDetectorService" android:foregroundServiceType="dataSync"/>
-        <receiver android:name=".notifications.NotificationReceiver" android:exported="false">
-        <intent-filter>
-            <action android:name="STOP" />
-        </intent-filter>
+            android:name=".CookerWhistleDetectorService"
+            android:foregroundServiceType="dataSync" />
+        <receiver
+            android:name=".notifications.NotificationReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="STOP" />
+            </intent-filter>
         </receiver>
     </application>
 

@@ -9,6 +9,7 @@ class NotificationReceiver : BroadcastReceiver() {
     companion object {
         const val STOP = "STOP"
     }
+
     override fun onReceive(context: Context?, intent: Intent?) {
         println("NEW_INTENT ${intent?.action}")
         if (intent?.action == STOP) {

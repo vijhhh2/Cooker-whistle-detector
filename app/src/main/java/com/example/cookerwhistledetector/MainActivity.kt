@@ -50,7 +50,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onDestroy() {
         super.onDestroy()
-        if(isFinishing) {
+        if (isFinishing) {
             Intent(
                 this,
                 CookerWhistleDetectorService::class.java

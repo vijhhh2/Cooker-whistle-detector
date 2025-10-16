@@ -1,13 +1,9 @@
 package com.example.cookerwhistledetector
 
-import android.Manifest
-import android.content.pm.PackageManager
 import android.media.AudioFormat
-import android.media.AudioManager
 import android.media.AudioRecord
 import android.media.MediaRecorder
 import android.util.Log
-import androidx.core.app.ActivityCompat
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -35,7 +31,11 @@ class AudioStreamProcessor() {
         bufferSize = AudioRecord.getMinBufferSize(SAMPLE_RATE, CHANNEL_CONFIG, AUDIO_FORMAT)
     }
 
-    fun start(scope: CoroutineScope, onAudioData: (ShortArray) -> Unit, onError: ((String) -> Unit)?) {
+    fun start(
+        scope: CoroutineScope,
+        onAudioData: (ShortArray) -> Unit,
+        onError: ((String) -> Unit)?
+    ) {
         if (recordingJob?.isActive == true) {
             Log.w(TAG, "Recording is already active.")
             onError?.invoke("Already recording")

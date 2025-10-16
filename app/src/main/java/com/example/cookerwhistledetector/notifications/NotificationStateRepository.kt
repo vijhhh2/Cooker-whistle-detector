@@ -5,7 +5,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 
 
-
 object NotificationStateRepository {
     private val _serviceState = MutableStateFlow(CookerWhistleDetectorService.ServiceState.STOPPED)
     val serviceState = _serviceState.asStateFlow()

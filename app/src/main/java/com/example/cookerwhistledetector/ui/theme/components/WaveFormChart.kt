@@ -12,10 +12,10 @@ fun WaveFormChart(
     amplitudes: List<Float>,
     modifier: Modifier = Modifier
 ) {
-    Canvas(modifier  = modifier) {
+    Canvas(modifier = modifier) {
         val canvasWidth = size.width
         val canvasHeight = size.height
-        val centerY  = canvasHeight / 2
+        val centerY = canvasHeight / 2
 
         val spacing = canvasWidth / amplitudes.size
         amplitudes.forEachIndexed { index, amplitude ->

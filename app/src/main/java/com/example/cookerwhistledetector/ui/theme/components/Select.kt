@@ -48,13 +48,17 @@ fun <T> SelectInput(
             modifier = Modifier
                 .background(Color.White)
                 .menuAnchor(
-                MenuAnchorType.PrimaryNotEditable,
-                !disabled
-            ) // This is important
+                    MenuAnchorType.PrimaryNotEditable,
+                    !disabled
+                ) // This is important
         )
-        ExposedDropdownMenu(expanded = isExpanded, onDismissRequest = { isExpanded = false }, modifier = Modifier.background(
-            MaterialTheme.colorScheme.secondaryContainer
-        )) {
+        ExposedDropdownMenu(
+            expanded = isExpanded,
+            onDismissRequest = { isExpanded = false },
+            modifier = Modifier.background(
+                MaterialTheme.colorScheme.secondaryContainer
+            )
+        ) {
             options.forEach { selectionOption ->
                 DropdownMenuItem(
                     onClick = {

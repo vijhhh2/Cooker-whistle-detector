@@ -38,10 +38,14 @@ fun AudioVisualizeScreen(navController: NavHostController, context: Context) {
         }
         println("Parsed size ${parsedData?.size} \nDownsampled Size ${downSampled?.size}")
         Text("Hello AudioVisualize Screen")
-        Box(modifier = Modifier.fillMaxSize().padding(16.dp), contentAlignment = Alignment.Center) {
+        Box(modifier = Modifier
+            .fillMaxSize()
+            .padding(16.dp), contentAlignment = Alignment.Center) {
             WaveFormChart(
                 amplitudes = downSampled ?: emptyList(),
-                modifier = Modifier.fillMaxWidth().height(100.dp)
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(100.dp)
             )
         }
     }

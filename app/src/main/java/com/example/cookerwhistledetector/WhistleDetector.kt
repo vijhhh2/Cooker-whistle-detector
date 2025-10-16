@@ -182,7 +182,7 @@ class WhistleDetector(
             lastDetectionTime = currentTime
 
             // Check if whistle has lasted long enough
-           lastDetectionTime = currentTime
+            lastDetectionTime = currentTime
 
             // Check if whistle has lasted long enough
             val whistleDuration = currentTime - whistleStartTime
@@ -257,7 +257,12 @@ class WhistleDetector(
             Whistling: $isWhistling
             Consecutive: $consecutiveDetections
             Duration: ${if (isWhistling) System.currentTimeMillis() - whistleStartTime else 0}ms
-            Cooldown remaining: ${maxOf(0, cooldownPeriod - (System.currentTimeMillis() - lastWhistleTime))}ms
+            Cooldown remaining: ${
+            maxOf(
+                0,
+                cooldownPeriod - (System.currentTimeMillis() - lastWhistleTime)
+            )
+        }ms
         """.trimIndent()
     }
 

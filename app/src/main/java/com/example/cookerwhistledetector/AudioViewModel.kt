@@ -11,7 +11,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 
-class AudioViewModel(application: Application): AndroidViewModel(application) {
+class AudioViewModel(application: Application) : AndroidViewModel(application) {
     private val audioProcessor = AudioStreamProcessor()
     private val whistleDetector = WhistleDetector(audioProcessor.getSampleRate())
     val audioPlayer = AudioPlayer(application.applicationContext)
@@ -85,7 +85,7 @@ class AudioViewModel(application: Application): AndroidViewModel(application) {
     }
 
     fun updateTargetCount(targetCount: SelectOption<String>) {
-        _targetCount.value =  targetCount
+        _targetCount.value = targetCount
     }
 
     fun increaseCount() {
